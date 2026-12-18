@@ -1,0 +1,6 @@
+node_modules/
+
+# NOTE: dist/ is intentionally NOT ignored. The compiled JavaScript is
+# committed so GitHub Pages (and any static host) can serve the site
+# straight from the branch, with no build step or CI required.
+# Rebuild with `npm run build` after changing anything in src/.
