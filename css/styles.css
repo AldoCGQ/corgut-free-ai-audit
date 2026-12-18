@@ -310,15 +310,16 @@ section[id] { scroll-margin-top: 84px; }
 .svc .chips span { font-family: var(--mono); font-size: .72rem; font-weight: 600; padding: 6px 11px; border-radius: 999px; border: 1px solid #2e3540; color: #b9c2cc; }
 
 /* ============ Team ============ */
-.team-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.person { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
+.concept-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.concept-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; }
 .avatar { width: 64px; height: 64px; border-radius: 20px; display: grid; place-items: center; font-weight: 800; font-size: 1.25rem; color: var(--on-lime); background: var(--lime); margin-bottom: 18px; }
-.person:nth-child(2) .avatar { background: var(--violet); color: #fff; }
-.person:nth-child(3) .avatar { background: var(--coral); color: #fff; }
-.person h3 { font-size: 1.2rem; font-weight: 800; }
-.person .role { color: var(--accent-text); font-weight: 700; font-size: .92rem; margin-top: 3px; }
-.person p { color: var(--muted); font-size: .94rem; margin-top: 12px; }
-.placeholder-note { font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: 20px; letter-spacing: .04em; }
+.concept-card:nth-child(2) .avatar { background: var(--violet); color: #fff; }
+.concept-card:nth-child(3) .avatar { background: var(--coral); color: #fff; }
+.concept-card:nth-child(4) .avatar { background: var(--card-2); color: var(--accent-text); border: 1px solid var(--line); }
+.concept-card h3 { font-size: 1.2rem; font-weight: 800; }
+.concept-card .role { color: var(--accent-text); font-weight: 700; font-size: .92rem; margin-top: 3px; }
+.concept-card p { color: var(--muted); font-size: .94rem; margin-top: 12px; }
+.concept-note { font-family: var(--mono); font-size: .74rem; color: var(--muted); margin-top: 20px; letter-spacing: .04em; }
 
 /* ============ FAQ ============ */
 .faq-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 56px; align-items: start; }
@@ -414,7 +415,7 @@ footer { border-top: 1px solid var(--line); padding: 44px 0 54px; }
 }
 @media (max-width: 640px) {
   .wrap { width: calc(100% - 32px); }
-  .steps, .sample-grid, .team-grid, .bento { grid-template-columns: 1fr; }
+  .steps, .sample-grid, .concept-grid, .bento { grid-template-columns: 1fr; }
   .svc.wide { grid-column: span 1; }
   .audit-form, .email-form { flex-direction: column; }
   .audit-form .btn, .email-form .btn { width: 100%; }
